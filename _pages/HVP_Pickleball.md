@@ -189,3 +189,28 @@ Here is the drilling guide for week 5: <a href="../Pickleball_materials/HVP_Sess
 
 
 
+<h3> Week 6: Speedup Placement </h3>
+
+Here is the drilling guide for week 6: <a href="../Pickleball_materials/HVP_Session_6_Drills.pdf"> (.pdf link) </a>
+
+<ol>
+  <li>Approach Retreat</li>
+  <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/01-approach-retreat-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+  <li>Middle, Wide, Putaway</li>
+    <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/02-middle-wide-read-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+
+  <li>Off the Bounce Speedups</li>
+    <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/03-bounce-speedups-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+
+  <li>Center vs. Outside</li>
+    <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/04-center-outside-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+
+</ol>
