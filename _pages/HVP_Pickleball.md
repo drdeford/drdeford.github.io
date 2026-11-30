@@ -214,3 +214,30 @@ Here is the drilling guide for week 6: <a href="../Pickleball_materials/HVP_Sess
 </p>
 
 </ol>
+
+<h3> Week 7: Fifth Shot Setup </h3>
+
+Here is the drilling guide for week 7: <a href="../Pickleball_materials/HVP_Session_7_Drills.pdf"> (.pdf link) </a>
+
+<ol>
+  <li>Approach Retreat</li>
+  <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/01-stationary-resets-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+  <li>Middle, Wide, Putaway</li>
+    <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/02-shake-bake-read-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+
+  <li>Off the Bounce Speedups</li>
+    <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/03-block-directions-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+
+  <li>Bounce and Pounce</li>
+    <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/04-bounce-pounce-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+
+</ol>
+
