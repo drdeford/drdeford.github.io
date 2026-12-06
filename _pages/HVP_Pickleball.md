@@ -21,7 +21,7 @@ I've been teaching lessons and writing about pickleball for about a decade. My m
 <hr>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/one_point.gif" width="75%"  title="One Pickleball Point." />
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/one_point.gif" width="25%"  title="One Pickleball Point." />
 </p>
 
 <hr>
@@ -241,3 +241,28 @@ Here is the drilling guide for week 7: <a href="../Pickleball_materials/HVP_Sess
 
 </ol>
 
+<h3> Week 8: Playing the Short Ball</h3>
+
+Here is the drilling guide for week 8: <a href="../Pickleball_materials/HVP_Session_8_Drills.pdf"> (.pdf link) </a>
+
+<ol>
+  <li>Approach Decisions</li>
+  <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/01-short-ball-approach-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+  <li>Dink Depth</li>
+    <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/02-dinking-depth-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+
+  <li>Foot Targeting</li>
+    <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/03-hit-their-feet-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+
+  <li>Center Decision 7-11</li>
+    <p align="center">
+<img src="https://raw.githubusercontent.com/drdeford/drdeford.github.io/refs/heads/master/Pickleball_materials/04-center-responsibility-court-only.gif" width="75%"  title="Wide and Slide Drill" />
+</p>
+
+</ol>
