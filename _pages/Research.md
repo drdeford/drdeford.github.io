@@ -230,8 +230,12 @@ WSU Technical Report Series #2013-2, (2013). </li>
 <bold><H3> Media Coverage</H3></bold>
 
 <ol>
+	<li><a href="https://theprimary.com/government/2026-12-04/marked-edge-redistricting-algorithms">Marked edges help algorithms generate unbiased maps for electoral analysis</a> (Primary News, 2026)</li>
+	<ul><li>Article discussing the potential of the Marked Edge Walk in the context of computational redistricting analysis. </li></ul>
 	<li><a href="https://www.vassar.edu/news/black-holes-large-language-models">From Black Holes to Large Language Models</a> (Larry Hertz Vassar Communications, 2026).</li>
 	<ul><li>Summary and interviews about student work during Vassar's URSI program studying the VRA post-Callais </li></ul>
+		<li><a href ="https://www.emergentmind.com/topics/marked-edge-walk-mew">Marked Edge Walk Overview</a> (Emergent Mind, 2025). </li>
+<ul><li>AI research assistant platform summary of the Marked Edge Walk preprint.</li></ul>
 	<li><a href="https://askdruniverse.wsu.edu/2025/11/20/whats-hardest-math-equation-world/">Ask Dr. Universe: What is the hardest math equation in the world?</a> (Melissa Mayer WSU Communications, 2025).</li>
 	<ul><li> Brief interview about hard math problems in  an educational series for children. </li></ul>
 <li><a href="https://www.vassar.edu/news/new-professors-bring-expertise-spanning-virology-to-volcanoes">
